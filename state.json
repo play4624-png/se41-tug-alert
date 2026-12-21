@@ -432,7 +432,7 @@
         "Work": "BE",
         "B": "P",
         "B/T": "N",
-        "배정예선": ""
+        "배정예선": "마36,구36"
       },
       "NINGBO VOYAGER|2026/12/22 14:30|PS-3|CTN-16|#1": {
         "선박명": "NINGBO VOYAGER",
@@ -588,7 +588,7 @@
         "Work": "DE",
         "B": "S",
         "B/T": "N",
-        "배정예선": "해50,구53"
+        "배정예선": "해50,서41"
       },
       "EMF VIKING I|2026/12/22 18:00|LNG|PS-3|#1": {
         "선박명": "EMF VIKING I",
@@ -919,6 +919,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "fb0d9a2394b4327a2201a4c97c4f94ddd4b69d36579fb2423609413718d7e315": 1797887436.608942
+  },
   "telegram_offset": 103207742
 }
