@@ -348,7 +348,7 @@
         "Work": "BE",
         "B": "P",
         "B/T": "N",
-        "배정예선": "서41,마36"
+        "배정예선": "마36,구36"
       },
       "HAFNIA PRESTIGE|2026/12/22 20:00|GSN|PS-3|#1": {
         "선박명": "HAFNIA PRESTIGE",
@@ -1171,6 +1171,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "b708c543fc362cbe72b977c321f73a12b5e23227cfd21e05b970fdbac6fc25d6": 1797928549.31827
+  },
   "telegram_offset": 103207742
 }
