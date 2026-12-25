@@ -636,7 +636,7 @@
         "시작점": "JH-2",
         "종료점": "NCP-5",
         "Work": "BE",
-        "B": "S",
+        "B": "P",
         "B/T": "N",
         "배정예선": "호17"
       },
@@ -1232,8 +1232,6 @@
   },
   "keyboard_ready": true,
   "recent_alerts": {
-    "a0ed1d0f3f2505358faa615dc11427de0859cd1ab68ab4ad06ec3ff35a913ac9": 1798190443.634325,
-    "7dbc406d7e35d6422825012b98be60a63a0a056b7f8a159a1230dd7b35706307": 1798190444.113622,
     "a1a9541b465fe164baedb566a582ad790db48bd4c9c2f2a19fbffdb6bcc5b837": 1798190726.788706
   },
   "telegram_offset": 103207742
