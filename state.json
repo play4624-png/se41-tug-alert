@@ -324,7 +324,7 @@
         "Work": "BE",
         "B": "S",
         "B/T": "Y",
-        "배정예선": "서41"
+        "배정예선": "마36"
       },
       "CA SHANGHAI|2026/12/26 13:00|PS-3|CTN-14|#1": {
         "선박명": "CA SHANGHAI",
@@ -348,7 +348,7 @@
         "Work": "DE",
         "B": "S",
         "B/T": "Y",
-        "배정예선": "서41,마36"
+        "배정예선": "마36"
       },
       "KEUM YANG 5|2026/12/26 13:30|WAK-13|KYP-9|#1": {
         "선박명": "KEUM YANG 5",
@@ -1351,6 +1351,9 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "cd8688ceaf5e56898ca2af76b31fb1ff25e089025ba7f2df542fab5781bc5fe7": 1798254933.125137,
+    "0182177cd94722d49712d749370ba91d4a2bd68d67912978896308d06b0f1d9d": 1798254933.64953
+  },
   "telegram_offset": 103207742
 }
