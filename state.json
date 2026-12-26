@@ -662,6 +662,18 @@
         "B/T": "N",
         "배정예선": ""
       },
+      "SONG YUN HE|2026/12/26 21:00|CTN-10|PS-3|#1": {
+        "선박명": "SONG YUN HE",
+        "총톤수": "16,737",
+        "흘수": "8.0",
+        "요청일시": "2026/12/26 21:00",
+        "시작점": "CTN-10",
+        "종료점": "PS-3",
+        "Work": "DE",
+        "B": "S",
+        "B/T": "N",
+        "배정예선": ""
+      },
       "EASLINE DALIAN|2026/12/26 21:00|PS-3|CTN-10|#1": {
         "선박명": "EASLINE DALIAN",
         "총톤수": "18,502",
@@ -1399,8 +1411,6 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {
-    "03f8d83d46de01f1485aa76c201eacb677ac7ea121dd284e17ad8464bafcf551": 1798248642.468301
-  },
+  "recent_alerts": {},
   "telegram_offset": 103207742
 }
