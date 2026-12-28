@@ -636,7 +636,7 @@
         "Work": "DE",
         "B": "P",
         "B/T": "N",
-        "배정예선": ""
+        "배정예선": "서41,중45"
       },
       "HEUNG-A JANICE|2026/12/29 23:30|CTN-15|PS-3|#1": {
         "선박명": "HEUNG-A JANICE",
@@ -871,6 +871,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "9e041ae3ae4fc61dfe185513fda8cd0b98251c782be4b4558b124ccb21126c4b": 1798498542.053839
+  },
   "telegram_offset": 103207742
 }
