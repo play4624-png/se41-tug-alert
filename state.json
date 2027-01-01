@@ -266,6 +266,18 @@
         "B/T": "N",
         "배정예선": "서19,광18"
       },
+      "KEOJE ESION|2027/01/01 21:20|GSP-4|WA-B|#1": {
+        "선박명": "KEOJE ESION",
+        "총톤수": "1,972",
+        "흘수": "0",
+        "요청일시": "2027/01/01 21:20",
+        "시작점": "GSP-4",
+        "종료점": "WA-B",
+        "Work": "DE",
+        "B": "-",
+        "B/T": "N",
+        "배정예선": "남19,강13"
+      },
       "HONOR GLORY|2027/01/01 22:00|CTN-10|PS-3|#1": {
         "선박명": "HONOR GLORY",
         "총톤수": "7,401",
@@ -1123,8 +1135,6 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {
-    "2287c2baa746aa0b3fe2e49ca74b51f2fdcf6a7aefc0ee1dcc7a0370c73db39e": 1798792524.555129
-  },
+  "recent_alerts": {},
   "telegram_offset": 103207742
 }
