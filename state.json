@@ -468,7 +468,7 @@
         "Work": "BE",
         "B": "S",
         "B/T": "Y",
-        "배정예선": ""
+        "배정예선": "서41"
       },
       "TN RHEA|2027/01/01 17:00|NCP-2|PS-3|#1": {
         "선박명": "TN RHEA",
@@ -528,7 +528,7 @@
         "Work": "BE",
         "B": "S",
         "B/T": "Y",
-        "배정예선": ""
+        "배정예선": "화37"
       },
       "ANNE|2027/01/01 19:00|LGP-1|WA-W|#1": {
         "선박명": "ANNE",
@@ -1183,6 +1183,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "56d3e8a4d53f9df460db2585f75e2aa44cb7ca17153a9ca5eead542afa467487": 1798772726.023273
+  },
   "telegram_offset": 103207742
 }
